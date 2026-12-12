@@ -6046,7 +6046,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsdmextension",
+    name: "libsdmextension_qti",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -6054,7 +6054,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libsdmextension.so",
+                "proprietary/vendor/lib64/libsdmextension_qti.so",
             ],
             shared_libs: [
                 "libdisplaydebug",
